@@ -1,0 +1,30 @@
+{
+  "kind": "singleType",
+  "collectionName": "abouts",
+  "info": {
+    "singularName": "about",
+    "pluralName": "abouts",
+    "displayName": "About"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "introduction": {
+      "type": "text"
+    },
+    "yearsExperience": {
+      "type": "integer"
+    },
+    "projectsCompleted": {
+      "type": "integer"
+    },
+    "description": {
+      "type": "text"
+    }
+  }
+}
